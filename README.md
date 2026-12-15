@@ -103,7 +103,7 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 
 ## Tools
 
-55 tools become available to your assistant:
+59 tools become available to your assistant:
 
 **Search**
 - `get_started` (welcome, plan and credits), `search_tips` (how to get the best results)
@@ -118,6 +118,12 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 - `enrich_companies` (the right contacts at firms you name; or name the people you want, each with their firm, and only they are looked up and delivered, with the ones we could not find named), `check_enrichment_status`, `cancel_enrichment` (stops a running job; delivered contacts stay)
 - `discover_investors` (Lookalike), `find_firms` (Firm Finder), `check_discovery_status`, `approve_discovery`, `cancel_discovery` (stops a run before its firm list is delivered and charged)
 - `find_company_investors` (who invested in a company you name: a firm list for review, with the round each firm joined; only firms found to have invested are listed, then you pick the firms to get contacts at)
+
+**Other investor asks**
+- `find_person` (an investor by their name: who they are and where they work today, then their contact details if you want them; people in investing only)
+- `check_my_list` (your own list of people: is each one still at the firm, with the same title, and does the email still work; four levels, from a check at 0.5 credit a person to the full research at 2; a person we cannot find is not charged)
+- `investor_question` (a question about investors or fundraising, answered from our database and the web with its sources; no credits, a daily limit)
+- `my_leads` (counts and lists from the leads your account already holds: by firm, place, title or type)
 
 **Warm investors (the investors you already know)**
 - `warm_investors_start` (starts a list for your raise and reads your LinkedIn data file: who in your network is an investor, of which type, and how well you know each one; not charged), `warm_investors_status` (where a list is, what each step found, and what the next step costs)

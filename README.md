@@ -109,7 +109,7 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 - `get_started` (welcome, plan and credits), `search_tips` (how to get the best results)
 - `refine_query` (turns your request into a search), `search_investors` (runs it), `check_search_status` (polls a long search), `cancel_search` (stops a running search before it is charged)
 - `list_advanced_options` (Advanced, LP and RIA filter menus)
-- `export_results` (CSV or Excel)
+- `export_results` (CSV or Excel: a download link that works for one hour, the same file as the dashboard's Download button; a search or a firm contacts run)
 - `show_results` (shows a finished list as a table inside the chat, in apps that draw pages; other apps get the first rows and the dashboard link)
 - `show_plan` (shows the plan of a search or a run as a card inside the chat before anything is charged, with its price and a Run button, in apps that draw pages; other apps get the plan as a few short lines), `plan_card_click` (used by the card itself when you press Run, not by the assistant)
 - `suggest_searches` (2 to 4 searches planned for a client or a raise, or more like the investors who replied; each one a card to confirm), `continue_search` (the rest of a test run, or more of any search, new people only)
@@ -170,7 +170,7 @@ You pay in credits, per new investor delivered:
 | Growth | 1,650 | 300 | $529 / mo |
 | Pro | 3,300 | 1,000 | $1,059 / mo |
 
-Every plan has every feature; only Pro removes the export watermark. Quarterly billing saves 10% and annual saves 20%. Solo customers who joined before 21 Nov 2026 keep $59 with 165 credits. Full pricing: https://8raise.com/#pricing. Change or cancel your plan on the dashboard.
+Every plan has every feature; plans differ only in credits. Quarterly billing saves 10% and annual saves 20%. Solo customers who joined before 21 Nov 2026 keep $59 with 165 credits. Full pricing: https://8raise.com/#pricing. Change or cancel your plan on the dashboard.
 
 ## Privacy and data
 

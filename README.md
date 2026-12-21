@@ -40,6 +40,18 @@ Each investor comes with name, title, firm, LinkedIn profile, email (about 65-75
 
 Results show in chat (top 3), on your dashboard (the full list), and as a CSV or Excel export. You can push them to HeyReach for LinkedIn outreach or to Instantly for email outreach (only people with an email we can use), send them to your own HubSpot (firms as companies, investors as contacts, one deal per firm in your raise pipeline), or have a campaign built from them as a draft you review.
 
+## How to ask
+
+Say it in your own words. 8Raise checks every person against what you wrote, by meaning, not only against filters.
+
+- **A need in words:** "angel investors in New York who studied or worked in India". People it cannot be shown for are left out.
+- **A share for each place:** "10 per country in Germany, France and Spain". Each place gets its share.
+- **Several kinds:** "VCs and angels". The kinds take turns in the list.
+- **Size:** "small funds" or "funds under $200 million".
+- **Angels:** a day job leaves nobody out. The search looks for proof that the person invests, and checks that the LinkedIn profile is the same person.
+
+The plan shows what the search will hold before anything runs. A short honest list beats a full wrong one: the search never fills a list with people off the ask.
+
 ## How it works in chat
 
 1. You describe who you want.

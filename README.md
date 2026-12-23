@@ -162,7 +162,7 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 - `get_outreach_report` (how your campaigns are going: replies and interested per campaign, and the investor types and countries that reply best), `get_outreach_replies` (the conversations, for example the ones waiting on your answer). Both read HeyReach or Instantly.
 
 **Exclusions and marks**
-- `upload_exclusion_list` (people or firms to skip), `import_linkedin_connections` (skip your LinkedIn network). Both apply to the workspace that is active on your dashboard.
+- `upload_exclusion_list` (people or firms to skip), `import_linkedin_connections` (skip your LinkedIn network). Both apply to the workspace you name, or to all of them. With more than one workspace, Claude asks which one.
 - `mark_not_a_fit` (mark delivered investors as not a fit, with your reason; they do not come back in that workspace's searches, a reason that names a kind of investor, such as "only growth rounds", becomes a rule your next searches follow, and every mark can be undone)
 - `mark_good_fit` (mark delivered investors as a good fit, with what you like about them; nobody is taken out, what you like, such as "small funds that lead seed rounds", is saved and your next searches pick investors like that first, and every mark can be undone)
 

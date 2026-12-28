@@ -121,7 +121,7 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 
 ## Tools
 
-62 tools become available to your assistant:
+69 tools become available to your assistant:
 
 **Search**
 - `get_started` (welcome, plan and credits), `search_tips` (how to get the best results)
@@ -160,6 +160,14 @@ Any client that supports the [Model Context Protocol](https://modelcontextprotoc
 - `send_to_attio` (firms go to Attio as companies and investors as people, with one line per firm on your raise list, and the research in a note; no doubles), `create_attio_list` (the raise list with our stages or your own, or check one you have), `sync_attio` (moves each firm to the stage that matches the marks you set in 8Raise and your HeyReach outreach; it also runs on its own every 10 minutes)
 - `set_pipeline_status` (where investors are: contacted, replied, meeting, passed or invested; HubSpot deals and Attio lists follow)
 - `get_outreach_report` (how your campaigns are going: replies and interested per campaign, and the investor types and countries that reply best), `get_outreach_replies` (the conversations, for example the ones waiting on your answer). Both read HeyReach or Instantly.
+
+**Messages to a whole list**
+- `write_list_messages` (a first message to everyone on a list: one text for each kind of investor, a line of their own for each person, a follow up and a subject; 1 credit for 50 written lines, and you see the price and the texts before anything is written)
+- `get_list_messages` (reads them, with what to look at before they go out), `change_list_messages` (your wording for a group or for one person, or take somebody out)
+- `draft_list_messages` (a draft campaign in HeyReach or Instantly, or drafts for Gmail; nothing is sent by us), `emails_to_draft` (hands the emails to the Gmail tool of your own assistant, 25 at a time)
+
+**Pipeline board**
+- `get_pipeline` (your columns, who stands where, amounts, notes, open tasks and the next meetings), `update_pipeline` (move an investor, add a note, a task or an amount)
 
 **Exclusions and marks**
 - `upload_exclusion_list` (people or firms to skip), `import_linkedin_connections` (skip your LinkedIn network). Both apply to the workspace you name, or to all of them. With more than one workspace, Claude asks which one.
